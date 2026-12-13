@@ -1,0 +1,7 @@
+{
+  "name": "hack-ac-worker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev", "typecheck": "tsc --noEmit" },
+  "devDependencies": { "@cloudflare/workers-types": "^4.20241230.0", "typescript": "^5.7.2", "wrangler": "^3.100.0" }
+}
